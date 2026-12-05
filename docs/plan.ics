@@ -24,32 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:188a0b0cf7d97af15ecc307d@wsei-calendar
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Warsaw:20261204T173000
-DTEND;TZID=Europe/Warsaw:20261204T190000
-SUMMARY:Głębokie sieci neuronowe (Deep Learning) – projekt
-LOCATION:Teams (online)
-DESCRIPTION:Grupa: konw/2/IS-AI IIIsemN\nZaliczenie: Zaliczenie ocena\nUwag
- i: Lack\nŹródło: https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/1
- 079
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:2c95bf5ada2497fb4a3108ef@wsei-calendar
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Warsaw:20261204T191000
-DTEND;TZID=Europe/Warsaw:20261204T204000
-SUMMARY:AI w biznesie
-LOCATION:Teams (online)
-DESCRIPTION:Grupa: konw/2/IS-AI IIIsemN\nZaliczenie: Zaliczenie ocena\nUwag
- i: Lack\nŹródło: https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/1
- 079
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:db9d8a584bd66c266fb7b7b2@wsei-calendar
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Warsaw:20261205T162000
