@@ -24,32 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c98f78d3027e8dd9854f78a6@wsei-calendar
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Warsaw:20261206T081500
-DTEND;TZID=Europe/Warsaw:20261206T120000
-SUMMARY:Kryptologia
-LOCATION:Teams (online)
-DESCRIPTION:Grupa: konw/2/IS-MGR IIIsemN\nZaliczenie: Zaliczenie ocena\nUwa
- gi: Lack\nŹródło: https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/
- 1079
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:a5f046b42cacf26cffab1986@wsei-calendar
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Warsaw:20261206T121500
-DTEND;TZID=Europe/Warsaw:20261206T151500
-SUMMARY:Firma symulacyjna
-LOCATION:Teams (online)
-DESCRIPTION:Grupa: konw/2/IS-MGR IIIsemN\nZaliczenie: Zaliczenie ocena\nUwa
- gi: Lack\nŹródło: https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/
- 1079
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:004be41a4cfce9415b06e06e@wsei-calendar
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Warsaw:20261218T173000
