@@ -24,32 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:95f97024b44a276f3ab4c9e1@wsei-calendar
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Warsaw:20261219T130000
-DTEND;TZID=Europe/Warsaw:20261219T143000
-SUMMARY:AI w biznesie
-LOCATION:Teams (online)
-DESCRIPTION:Grupa: lab/2/IS-AI IIIsemN\nZaliczenie: Zaliczenie ocena\nUwagi
- : Lack\nŹródło: https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/10
- 79
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:6102f44b4cc7ebf547968dfa@wsei-calendar
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Warsaw:20261219T162000
-DTEND;TZID=Europe/Warsaw:20261219T175000
-SUMMARY:AI w biznesie
-LOCATION:Teams (online)
-DESCRIPTION:Grupa: lab/2/IS-AI IIIsemN\nZaliczenie: Zaliczenie ocena\nUwagi
- : Lack\nŹródło: https://harmonogram.krakow.ideis.pl/Plany/PlanyTokow/10
- 79
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:fa7f31b144478d5af0b4f29a@wsei-calendar
 DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Warsaw:20261220T081000
